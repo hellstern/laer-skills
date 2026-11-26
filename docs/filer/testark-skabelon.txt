@@ -1,0 +1,57 @@
+# Testark: [skill'ens navn]
+
+Version, der testes: [version og dato]
+Model og værktøj: [fx Claude-appen, gratis konto / OpenCode med DeepSeek V4.1 Flash Free]
+
+## 1. Triggertest
+
+Kør hver prompt i en ny chat.
+
+| # | Prompt | Skal ramme? | Runde 1 | Runde 2 |
+| --- | --- | --- | --- | --- |
+| 1 | | Ja | | |
+| 2 | | Ja | | |
+| 3 | | Ja | | |
+| 4 | | Ja | | |
+| 5 | | Nej | | |
+| 6 | | Nej | | |
+
+Rettelser til description efter runde 1:
+
+## 2. Testopgaver
+
+| # | Prompt | Filer | Forventet resultat |
+| --- | --- | --- | --- |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+## 3. Tjekpunkter og bedømmelse
+
+### Testopgave 1
+
+| Tjekpunkt | Uden skill | Med skill | Bevis (citat eller henvisning) |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
+| | | | |
+
+Antal bestået: uden [ ] af [ ], med [ ] af [ ]
+
+## 4. Med og uden: tre forskelle, der betyder noget for læseren
+
+1.
+2.
+3.
+
+Koster skill'en mere tid eller mere af brugsgrænsen?
+
+## 5. Mine noter
+
+Det, der ikke kan blive til et tjekpunkt, men som jeg lagde mærke til:
+
+## 6. Rettelser og runde 2
+
+| Rettelse | Hvorfor | Blev det bedre? |
+| --- | --- | --- |
+| | | |

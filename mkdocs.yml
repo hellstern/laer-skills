@@ -1,0 +1,95 @@
+site_name: Lær skills
+site_url: https://hellstern.github.io/laer-skills/
+repo_url: https://github.com/hellstern/laer-skills
+edit_uri: ""
+site_description: Et praktisk kursus i at bygge, teste og dele skills til Claude og OpenCode, skrevet til dig, der ikke er udvikler
+site_author: Azanta
+copyright: Azanta.ai, kursusmateriale til deltagere på Azantas AI-forløb
+
+theme:
+  name: material
+  language: da
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Skift til mørk visning
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Skift til lys visning
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    logo: material/puzzle-outline
+
+extra_css:
+  - stylesheets/azanta.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Forside:
+      - index.md
+      - Sådan bruger du kurset: forside/saadan-bruger-du-kurset.md
+  - 1. Grundbegreber:
+      - grund/index.md
+      - Hvad er en skill?: grund/hvad-er-en-skill.md
+      - Claude læser i tre lag: grund/tre-lag.md
+      - Mappen og SKILL.md: grund/mappen-og-skill-md.md
+      - Hvor virker skills?: grund/hvor-virker-skills.md
+  - 2. Byg en skill:
+      - byg/index.md
+      - "Casen: Mindstrup Kommune": byg/casen.md
+      - Skriv en god description: byg/description.md
+      - Skriv instruktionerne: byg/instruktioner.md
+      - Upload og test i Claude: byg/upload-claude.md
+      - Samme skill i OpenCode: byg/opencode.md
+  - 3. Gør den bedre:
+      - bedre/index.md
+      - Ekstra filer: bedre/ekstra-filer.md
+      - Styring og indbygget tjek: bedre/styring-og-tjek.md
+      - Scripts, når tal skal være rigtige: bedre/scripts.md
+      - Skills, der arbejder sammen: bedre/samarbejde.md
+  - 4. Test og evaluering:
+      - test/index.md
+      - Bliver den brugt?: test/triggertest.md
+      - Med og uden skill: test/med-og-uden.md
+      - Testsæt og tjekpunkter: test/testsaet.md
+      - Forbedringsløkken: test/forbedring.md
+  - 5. Del og brug:
+      - del/index.md
+      - Sikkerhed: del/sikkerhed.md
+      - Skills hos en kunde: del/hos-kunden.md
+      - Afsluttende opgave: del/afsluttende-opgave.md
+  - 6. Opslag:
+      - opslag/index.md
+      - Ordliste: opslag/ordliste.md
+      - Felter i SKILL.md: opslag/felter.md
+      - Skabeloner: opslag/skabeloner.md
+      - Fejlfinding: opslag/fejlfinding.md
+      - Kilder og videre læsning: opslag/kilder.md

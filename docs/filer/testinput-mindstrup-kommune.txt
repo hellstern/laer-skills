@@ -1,0 +1,39 @@
+# Testinput: forsøg med AI-referater i Mindstrup Kommune
+
+*Fiktive data til at teste skill'en ledelsesnotat. Mindstrup Kommune findes ikke.*
+
+**Opgave til Claude:** "Skriv et ledelsesnotat til kommunaldirektør Birgitte Lauesen. Hun skal beslutte, om forsøget med AI-referater skal udvides til hele forvaltningen."
+
+## Baggrund
+
+Teknik og Miljø i Mindstrup Kommune har i tre måneder (august til oktober) prøvet et AI-værktøj, der laver udkast til mødereferater. 64 medarbejdere i fire afdelinger har fået adgang. Alle fik en introduktion på 30 minutter.
+
+## Brug i oktober (fra værktøjets log)
+
+| Afdeling | Med adgang | Har brugt værktøjet mindst 3 gange i oktober |
+|---|---|---|
+| Byggesag | 22 | 15 |
+| Vej og Park | 18 | 4 |
+| Miljø | 16 | 9 |
+| Sekretariat | 8 | 7 |
+| **I alt** | **64** | **35** |
+
+## Spørgeskema (41 af 64 har svaret)
+
+| Spørgsmål | Ja | Nej | Ved ikke |
+|---|---|---|---|
+| Sparer værktøjet dig tid? | 24 | 9 | 8 |
+| Ved du, om du må bruge værktøjet til møder med borgere? | 12 | 21 | 8 |
+| Har din leder talt med dig om værktøjet efter introduktionen? | 13 | 28 | 0 |
+
+17 af de 23, der ikke har svaret, er fra Vej og Park. Mange i Vej og Park arbejder udendørs og har færre møder.
+
+## Fra forsøgets kommentarfelt
+
+- "Referatet er klar, før jeg er tilbage ved skrivebordet." (Sekretariat)
+- "Jeg ved ikke, om jeg må bruge det, når der sidder en borger med." (Byggesag)
+- "Vi har næsten ingen møder, der skal skrives referat af." (Vej og Park)
+
+## Økonomi
+
+Licensen koster 95 kr. pr. bruger pr. måned. En udvidelse til hele forvaltningen er 210 brugere.
